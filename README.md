@@ -22,8 +22,7 @@ The `searcher(q)` function in `search_movie.py` performs the following steps:
   ```env
   GROQ_API_KEY=your_groq_api_key_here
   ```
-- **Vector Database**: Ensure `./chroma_db` exists and contains the `"movies_data"` collection (generated from `movies.csv` via `movie_data.ipynb`).
-
+- **Vector Database**: Ensure `./chroma_db` exists and contains the `"movies_data"` collection 
 ## Usage
 
 Run the script directly to execute the built-in sample query (`"suggest me some funny movie titles"`):
